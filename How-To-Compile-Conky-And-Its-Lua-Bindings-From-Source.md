@@ -4,8 +4,7 @@
 
 In order to use Conky with Lua, Conky must be built with Lua bindings for Cairo and imlib2.
 
-To begin, you will need to install both the lua development and lua 5.1 development packages.  
-Your best means of installing these first two packages is through your Linux distro's package manager.  
+To begin, you will need to install both the lua development and lua 5.1 development packages. Your best means of installing these first two packages is through your Linux distro's package manager.  
 
 On Void Linux, these packages are named *lua-devel* and *lua51-devel*, respectively.  
 On Arch Linux, the naming convention is quite similar, IIRC.  
