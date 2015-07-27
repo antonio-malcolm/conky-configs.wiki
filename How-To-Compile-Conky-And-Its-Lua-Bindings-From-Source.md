@@ -19,10 +19,10 @@ Links to the source code for the two dependencies, as well as for the latest ver
 
 Here's a breakdown of the requirements, with side notes (from higher to lower level):
 
-Conky (requires tolua++, tolua, MUST use lua51-devel to build the lua-bindings)
-tolua++ (aka, toluapp, requires tolua and lua51-devel)
-tolua (requires lua-devel)
-lua-devel
+Conky (requires tolua++, tolua, MUST use lua51-devel to build the lua-bindings)  
+tolua++ (aka, toluapp, requires tolua and lua51-devel)  
+tolua (requires lua-devel)  
+lua-devel  
 lua51-devel
  
 And, here's a bit of a diagram:
