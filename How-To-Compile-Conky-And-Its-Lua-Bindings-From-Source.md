@@ -4,6 +4,8 @@
 
 In order to use Conky with Lua, Conky must be built with Lua bindings for Cairo and imlib2.
 
+(This is in addition to any packages necessary to build conky without Lua bindings, as well as to support the other various configurable options listed for conky via ccmake: libglib-devel, libxml2-devel, libXft-devel, libXdamage-devel, imlib2-devel, wireless_tools-devel, libcurl-devel, and ncurses-devel, to name a few.)
+
 To begin, you will need to install both the lua development and lua 5.1 development packages. Your best means of installing these first two packages is through your Linux distro's package manager.  
 
 On Void Linux, these packages are named *lua-devel* and *lua51-devel*, respectively.  
@@ -58,6 +60,19 @@ CCFLAGS = ['-I/usr/include/lua5.1', '-ansi', '-Wall', '-fPIC']
 prefix = '/usr/local'
 LIBS = ['lua5.1', 'dl', 'm']
 
+```
+
+Additionally, you'll need to edit _custom-5.1.py_, similarly to config_linux.py, and to point correctly to your lua5.1 lib path:
+
+```
+CCFLAGS = ['-I/usr/include/lua5.1', '-ansi', '-Wall', '-fPIC']
+LIBPATH = ['/usr/lib']
+LIBS = ['lua5.1', 'dl', 'm']
+prefix = '/mingw'
+#build_dev=1
+tolua_bin = 'tolua++5.1'
+tolua_lib = 'tolua++5.1'
+TOLUAPP = 'tolua++5.1'
 ```
 
 In the conky project source, you'll need to edit _cmake/ConkyPlatformChecks.cmake_, line 254, like so:
